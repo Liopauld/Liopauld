@@ -1,88 +1,88 @@
-<h1 align="center">Hi, I'm Paul Dominic 👋</h1>
-
 <p align="center">
-  <b>Student</b> · Bachelor of Science in Information Technology<br />
-  
-</p>
-
-<p align="center">
-  <a href="mailto:paulrainiel01@gmail.com">
-    <img src="https://img.shields.io/badge/Email-paulrainiel01@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://liopauld.github.io/portfolio/">
+    <img src="https://liopauld.github.io/portfolio/assets/banner.svg" alt="A Japanese city skyline at sunset with a red sun, a train and paper lanterns" width="100%" />
   </a>
 </p>
 
----
+<h1 align="center">Paul Dominic Syparrado</h1>
 
-### 🛠️ Tech I build with
+<p align="center">
+  <b>Full-stack developer</b> · Student, BS Information Technology · Technological University of the Philippines<br />
+  I take apps from an empty repo to a working product: payroll, scheduling, schools and ML.<br />
+  <i lang="ja">白紙から、完成まで。</i> From a blank page to finished.
+</p>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<p align="center">
+  <a href="https://liopauld.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-liopauld.github.io-b8392a?style=for-the-badge&labelColor=1f1b16" alt="Portfolio" /></a>
+  <a href="https://liopauld.github.io/portfolio/resume.html"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-read%20it-b8392a?style=for-the-badge&labelColor=1f1b16" alt="Résumé" /></a>
+  <a href="mailto:paulrainiel01@gmail.com"><img src="https://img.shields.io/badge/Email-paulrainiel01%40gmail.com-b8392a?style=for-the-badge&labelColor=1f1b16" alt="Email" /></a>
+</p>
+
+<p align="center"><b>Open to internships, jobs and freelance projects.</b></p>
 
 ---
 
-### ⚡ Currently
+### 作品 · Live now
 
-- 🔭 Building full-stack products end-to-end — most recently **HeyFutureJasmine**, a timed-delivery time-capsule app.
-- 🌱 Going deeper on **applied ML** (FastAPI + model serving) and **background job pipelines** (BullMQ + Redis).
-- 📱 Exploring **cross-platform mobile** by wrapping React apps with Capacitor.
-- 💡 Open to collaboration and freelance work.
+| Project | What it is | Stack | Try it |
+| --- | --- | --- | --- |
+| **Arckairos** | A web workspace for an architecture studio: projects, task boards, staff scheduling with conflict checks, document versions and payroll with locked payslips. Gemini drafts planning proposals that people review. | Next.js · TypeScript · Prisma · PostgreSQL | [Open the demo ↗](https://arckairos.vercel.app) |
+| **[HeyFutureJasmine](https://github.com/Liopauld/HeyFutureJasmine)** | A time capsule for two: seal letters and have them delivered on a chosen day, even when Redis isn't there. | React · Express · MongoDB · BullMQ | [Open the site ↗](https://heyfuturejasmine-web.onrender.com) |
+| **Lumen School** | A learning and assessment platform for a school: lessons, quizzes, exams and results, with uploads in MongoDB GridFS. | React · TypeScript · Express · MongoDB | [Open the site ↗](https://lumen-school.onrender.com) |
 
----
+<sub>Arckairos and Lumen School are private repos. Lumen School runs on a free server, so its first load can take about half a minute.</sub>
 
-### 🚀 Featured projects
+### 試作 · More projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[HeyFutureJasmine](https://github.com/Liopauld/HeyFutureJasmine)** | A themed time-capsule for two — seal letters and have them delivered on a future date, reliably | React · Express · MongoDB · BullMQ |
-| **[ChiliScope](https://github.com/Liopauld/chiliscope)** | ML system that predicts chili heat levels from flower morphology | FastAPI · Python · React |
-| **[CircuitVision](https://github.com/Liopauld/CircuitVision)** | Electronics marketplace with a mock wallet + admin console, web & mobile | React · Capacitor · Express |
-| **[ITPathfinder](https://github.com/Liopauld/ITLec)** | AI career-guidance platform with gamified learning tracks (monorepo) | Next.js · Prisma · PostgreSQL |
-| **[SchedEase](https://github.com/Liopauld/schedease)** | Automated class & room scheduling with role-based dashboards | React · Express · MySQL |
-| **[HimigHub](https://github.com/Liopauld/HimigHub)** | Music-focused web platform with a dedicated Node backend | React · Node |
+| **[ChiliScope](https://github.com/Liopauld/chiliscope)** | Reads chili flower shape to predict how hot the fruit will be before it ripens | FastAPI · Python · React |
+| **[CircuitVision](https://github.com/Liopauld/CircuitVision)** | A student marketplace for ESP32, Raspberry Pi and Arduino gear, also a native app via Capacitor | React · Capacitor · Express |
+| **[ITPathfinder](https://github.com/Liopauld/ITLec)** | AI career guidance for IT students, with gamified learning tracks | Next.js · Prisma · PostgreSQL |
+| **[SchedEase](https://github.com/Liopauld/schedease)** | Automated class and room scheduling with dashboards for each role | React · Express · MySQL |
+| **[HimigHub](https://github.com/Liopauld/HimigHub)** | A music platform with its own Node back end | React · Node |
 
 ---
 
-### 📊 GitHub at a glance
+### 技術 · Stack
+
+![TypeScript](https://img.shields.io/badge/TypeScript-1f1b16?style=flat-square&logo=typescript&logoColor=f4ead9)
+![JavaScript](https://img.shields.io/badge/JavaScript-1f1b16?style=flat-square&logo=javascript&logoColor=f4ead9)
+![Python](https://img.shields.io/badge/Python-1f1b16?style=flat-square&logo=python&logoColor=f4ead9)
+![React](https://img.shields.io/badge/React-1f1b16?style=flat-square&logo=react&logoColor=f4ead9)
+![Next.js](https://img.shields.io/badge/Next.js-1f1b16?style=flat-square&logo=nextdotjs&logoColor=f4ead9)
+![Vite](https://img.shields.io/badge/Vite-1f1b16?style=flat-square&logo=vite&logoColor=f4ead9)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-1f1b16?style=flat-square&logo=tailwindcss&logoColor=f4ead9)
+![Node.js](https://img.shields.io/badge/Node.js-b8392a?style=flat-square&logo=nodedotjs&logoColor=f4ead9)
+![Express](https://img.shields.io/badge/Express-b8392a?style=flat-square&logo=express&logoColor=f4ead9)
+![FastAPI](https://img.shields.io/badge/FastAPI-b8392a?style=flat-square&logo=fastapi&logoColor=f4ead9)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-b8392a?style=flat-square&logo=postgresql&logoColor=f4ead9)
+![MongoDB](https://img.shields.io/badge/MongoDB-b8392a?style=flat-square&logo=mongodb&logoColor=f4ead9)
+![MySQL](https://img.shields.io/badge/MySQL-b8392a?style=flat-square&logo=mysql&logoColor=f4ead9)
+![Prisma](https://img.shields.io/badge/Prisma-b8392a?style=flat-square&logo=prisma&logoColor=f4ead9)
+![Docker](https://img.shields.io/badge/Docker-1f1b16?style=flat-square&logo=docker&logoColor=f4ead9)
+![Capacitor](https://img.shields.io/badge/Capacitor-1f1b16?style=flat-square&logo=capacitor&logoColor=f4ead9)
+
+---
+
+### 記録 · GitHub at a glance
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Liopauld&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Liopauld&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Liopauld&show_icons=true&count_private=true&hide_border=true&bg_color=f4ead9&title_color=b8392a&text_color=1f1b16&icon_color=b8392a" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Liopauld&layout=compact&langs_count=8&hide_border=true&bg_color=f4ead9&title_color=b8392a&text_color=1f1b16" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Liopauld&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Liopauld&hide_border=true&background=f4ead9&ring=b8392a&fire=b8392a&currStrkNum=1f1b16&sideNums=1f1b16&currStrkLabel=b8392a&sideLabels=1f1b16&dates=5b5247&stroke=dcc3a0" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Liopauld/Liopauld/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Liopauld/Liopauld/output/github-snake.svg" alt="Contribution graph being eaten by a snake" />
+  </picture>
 </p>
 
 ---
 
-### 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Liopauld&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub trophies" />
-</p>
-
----
-
-### 🐍 Contribution graph
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Liopauld/Liopauld/output/github-snake-dark.svg" alt="Contribution snake animation" />
-</p>
-
----
-
-<p align="center">
-  <i>💬 Open to collaboration, freelance work, and new opportunities — reach me at paulrainiel01@gmail.com</i>
-</p>
+<p align="center"><i lang="ja">共に、創ろう。</i> Let's build something together: <a href="mailto:paulrainiel01@gmail.com">paulrainiel01@gmail.com</a></p>
