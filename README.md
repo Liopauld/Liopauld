@@ -9,7 +9,7 @@
 <p align="center">
   <b>Full-stack developer</b> · Student, BS Information Technology · Technological University of the Philippines<br />
   I take apps from an empty repo to a working product: payroll, scheduling, schools and ML.<br />
-  <i lang="ja">白紙から、完成まで。</i> From a blank page to finished.
+  From a blank page to finished.
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 
 ---
 
-### 作品 · Live now
+### Live now
 
 | Project | What it is | Stack | Try it |
 | --- | --- | --- | --- |
@@ -32,7 +32,7 @@
 
 <sub>Arckairos and Lumen School are private repos. Lumen School runs on a free server, so its first load can take about half a minute.</sub>
 
-### 試作 · More projects
+### More projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
@@ -44,7 +44,7 @@
 
 ---
 
-### 技術 · Stack
+### Stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-1f1b16?style=flat-square&logo=typescript&logoColor=f4ead9)
 ![JavaScript](https://img.shields.io/badge/JavaScript-1f1b16?style=flat-square&logo=javascript&logoColor=f4ead9)
@@ -65,7 +65,7 @@
 
 ---
 
-### 記録 · GitHub at a glance
+### GitHub at a glance
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Liopauld&show_icons=true&count_private=true&hide_border=true&bg_color=f4ead9&title_color=b8392a&text_color=1f1b16&icon_color=b8392a" alt="GitHub stats" />
@@ -85,4 +85,4 @@
 
 ---
 
-<p align="center"><i lang="ja">共に、創ろう。</i> Let's build something together: <a href="mailto:paulrainiel01@gmail.com">paulrainiel01@gmail.com</a></p>
+<p align="center">Let's build something together: <a href="mailto:paulrainiel01@gmail.com">paulrainiel01@gmail.com</a></p>
